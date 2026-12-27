@@ -1,0 +1,1 @@
+50 features list is in README.md and inside app, 50 Features tab.
