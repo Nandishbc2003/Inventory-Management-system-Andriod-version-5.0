@@ -107,6 +107,7 @@ val featureList=listOf(
   }){Text("Save")}},dismissButton={TextButton(onClick=onClose){Text("Cancel")}})
 }
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable fun StockScreen(vm:InventoryViewModel){
  val txns by vm.transactions.collectAsState()
  LazyColumn(Modifier.fillMaxSize().padding(16.dp),verticalArrangement=Arrangement.spacedBy(8.dp)){
